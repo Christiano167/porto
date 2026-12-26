@@ -8,7 +8,9 @@
       "Bash(gh repo *)",
       "Bash(gh auth *)",
       "Bash(git remote *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)"
     ]
   }
 }
