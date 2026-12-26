@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Read(//home/claude/.claude/**)",
+      "Read(//root/.claude/**)",
+      "Read(//c/Users/billy/.agents/skills/**)",
+      "Bash(gh repo *)",
+      "Bash(gh auth *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
